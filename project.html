@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Office Task Manager</title>
+
+    <!-- CSS INSIDE HTML -->
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            padding: 20px;
+            max-width: 700px;
+            margin: auto;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        input {
+            padding: 10px;
+            margin: 5px;
+            width: 45%;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button {
+            padding: 10px 15px;
+            cursor: pointer;
+            border: none;
+            background: #007BFF;
+            color: white;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background: #007BFF;
+            color: white;
+        }
+
+        .doneBtn {
+            background: green;
+        }
+
+        .deleteBtn {
+            background: red;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Office Task Manager</h1>
+
+    <!-- Input Fields -->
+    <input type="text" id="taskName" placeholder="Enter Task Name">
+    <input type="text" id="employeeName" placeholder="Employee Name">
+    <button id="addTaskBtn">Add Task</button>
+
+    <p id="message"></p>
+
+    <!-- Task Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Task</th>
+                <th>Employee</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="taskTable"></tbody>
+    </table>
+</div>
+
+<!-- JavaScript File -->
+<script src="qu.js"></script>
+
+</body>
+</html>
